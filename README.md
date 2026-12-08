@@ -12,9 +12,9 @@ Possuo interesse em desenvolvimento de software, suporte a sistemas, automação
 
 <br>
 
-![GitHub](https://github.com/fofonkapintorafael-arch)
-![Tecnologia](https://img.shields.io/badge/Tecnologia-30%2B_anos_de_experiência-0A66C2?style=for-the-badge)
+![Tecnologia](https://img.shields.io/badge/Tecnologia-0A66C2?style=for-the-badge)
 
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/fofonkapintorafael-arch)
 </div>
 
 ## 👋 Sobre mim
