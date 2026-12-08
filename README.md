@@ -12,20 +12,19 @@ Possuo interesse em desenvolvimento de software, suporte a sistemas, automação
 
 <br>
 
-![Tecnologia](https://img.shields.io/static/v1?message=Tecnologia&color=0A66C2&style=for-the-badge)
-
+<picture><img alt="Tecnologia" src="https://img.shields.io/badge/Tecnologia-0A66C2?style=for-the-badge"></picture>
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/fofonkapintorafael-arch)
 </div>
 
 ## 👋 Sobre mim
 
-Sou profissional da área de Tecnologia da Informação, com mais de 30 anos de experiência em diferentes áreas do setor.
+Sou profissional da área de Tecnologia da Informação, com experiência em suporte de sistemas e conhecimentos em desenvolvimento de software, banco de dados e tecnologia.
 
-Ao longo da minha carreira participei de projetos de desenvolvimento, implantação de sistemas, infraestrutura, suporte técnico, gestão de equipes, operações, atendimento ao cliente, análise de dados, treinamento e docência.
+Atualmente atuo na área de suporte de sistemas, auxiliando no atendimento a clientes, análise de demandas e resolução de problemas relacionados a sistemas. Também estou em formação técnica em Desenvolvimento de Sistemas, ampliando meus conhecimentos em programação, SQL, JavaScript, TypeScript, Java e modelagem de dados.
 
-Atualmente também dedico parte da minha atuação ao ensino de programação, banco de dados, desenvolvimento de sistemas, ferramentas de produtividade, Git e GitHub.
+Ao longo da minha trajetória acadêmica e profissional, desenvolvi habilidades de comunicação, organização, trabalho em equipe e aprendizado contínuo. Tenho interesse em desenvolvimento de software, automação de processos, análise de dados e soluções tecnológicas.
 
-Acredito que tecnologia precisa resolver problemas reais. Por isso procuro unir conhecimento técnico, experiência profissional, organização, documentação e capacidade de ensinar.
+Acredito que a tecnologia deve facilitar processos, solucionar problemas e gerar resultados reais. Por isso, busco unir conhecimento técnico, dedicação, capacidade de aprendizado e vontade de evoluir constantemente no setor de TI.
 
 ## 🎓 Formação acadêmica
 
@@ -147,12 +146,12 @@ Tenho interesse especial em boas práticas de desenvolvimento e organização de
 </p>
 
 ## 🌎 Onde me encontrar
-
 <p>
 <a href="https://github.com/fofonkapintorafael-arch">
+<img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
-
-<a href="www.linkedin.com/in/rafael-fofonka-pinto">
+<a href="https://www.linkedin.com/in/rafael-fofonka-pinto">
+<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge">
 </a>
 </p>
 
